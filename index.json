@@ -2,25 +2,6 @@
   "schemaVersion": 1,
   "plugins": [
     {
-      "id": "panoone.autoremote",
-      "repository": "the-bluespace/panoone.autoremote",
-      "version": "0.1.0",
-      "category": "transfer",
-      "name": {
-        "en": "AutoRemote",
-        "zh-CN": "AutoRemote",
-        "es": "AutoRemote",
-        "ja": "AutoRemote"
-      },
-      "description": {
-        "en": "Move downloaded images to an SSH server after verifying their SHA-256.",
-        "zh-CN": "下载期间将图片写入 SSH 服务器的任务子目录，逐张校验后释放本地缓存。",
-        "es": "Transfiere las imágenes por SSH y comprueba su SHA-256.",
-        "ja": "画像を SSH で転送し、SHA-256 を検証します。"
-      },
-      "packageHash": "12eeba8ef1f8f460666f354c7042b3e34a75818fe8467e43e2b44e479c3565ff"
-    },
-    {
       "id": "panoone.gsv",
       "repository": "the-bluespace/panoone.gsv",
       "version": "0.1.0",
@@ -38,6 +19,25 @@
         "es": "Metadatos de panoramas de Google Street View."
       },
       "packageHash": "92ba75ffdf6e1c64a0a99a9bdb8d1eee59918c3a33adddabd6e9707573545603"
+    },
+    {
+      "id": "panoone.autoremote",
+      "repository": "the-bluespace/panoone.autoremote",
+      "version": "0.1.0",
+      "category": "transfer",
+      "name": {
+        "en": "AutoRemote",
+        "zh-CN": "AutoRemote",
+        "es": "AutoRemote",
+        "ja": "AutoRemote"
+      },
+      "description": {
+        "en": "Move downloaded images to an SSH server after verifying their SHA-256.",
+        "zh-CN": "下载期间将图片写入 SSH 服务器的任务子目录，逐张校验后释放本地缓存。",
+        "es": "Transfiere las imágenes por SSH y comprueba su SHA-256.",
+        "ja": "画像を SSH で転送し、SHA-256 を検証します。"
+      },
+      "packageHash": "12eeba8ef1f8f460666f354c7042b3e34a75818fe8467e43e2b44e479c3565ff"
     },
     {
       "id": "panoone.gsv-depth",

@@ -5,7 +5,7 @@
 | Plugin | Repository | Distribution |
 | --- | --- | --- |
 | AutoRemote | [the-bluespace/panoone.autoremote](https://github.com/the-bluespace/panoone.autoremote) | Optional |
-| Google Street View | [the-bluespace/panoone.gsv](https://github.com/the-bluespace/panoone.gsv) | Bundled source |
+| Google Street View | [the-bluespace/panoone.gsv](https://github.com/the-bluespace/panoone.gsv) | Recommended download |
 | Street View depth | [the-bluespace/panoone.gsv-depth](https://github.com/the-bluespace/panoone.gsv-depth) | Optional |
 | Mapillary | [the-bluespace/panoone.mapillary](https://github.com/the-bluespace/panoone.mapillary) | Bundled source |
 | Core operations | [the-bluespace/panoone.ops-core](https://github.com/the-bluespace/panoone.ops-core) | Data engine component |
