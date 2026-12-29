@@ -95,6 +95,21 @@
         "es": "Operaciones predeterminadas de procesamiento de metadatos."
       },
       "packageHash": "f270ab5579ac9d1088cf9f6cc56f75b82e4ed59e80bedf02298b0c06b1953bae"
+    },
+    {
+      "id": "pano-study.baidu-streetview",
+      "repository": "BrownDustSV/PanoOne-BDSV-plugin",
+      "version": "0.1.0",
+      "category": "source",
+      "name": {
+        "en": "Baidu Street View",
+        "zh-CN": "百度街景"
+      },
+      "description": {
+        "en": "Collect current and historical panoramas by area, look up SVIDs and download panoramic JPEG images.",
+        "zh-CN": "按区域采集当前及历史街景，按 SVID 查询拍摄信息，下载全景 JPEG 影像。"
+      },
+      "packageHash": "ea11ba998f49ac699a634527b28971d02e09e13dc2503e08dc0728292ffebf4d"
     }
   ]
 }
